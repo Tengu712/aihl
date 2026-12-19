@@ -6,7 +6,7 @@ tags: [ae, aead, aes, encryption, gcm, security, skc]
 
 ## What's AES-GCM
 
-AES-GCMはブロック暗号としてAESを・暗号利用モードとしてGCMを採用した暗号化アルゴリズム。
+AES-GCMはブロック暗号としてAESを・暗号利用モードとして[GCM](./GCM.md)を採用した暗号化アルゴリズム。
 正式にはRFC 5116でAEAD\_AES\_128\_GCMおよびAEAD\_AES\_256\_GCMとして定義されている。
 
 一般に普及した技術であり、ハードウェアレベルの助けもあって、大きなデータに対しても多くの環境で高速に動作する。
@@ -69,8 +69,6 @@ func decryptAES128GCM(_ data: Data, using key: SymmetricKey) throws -> Data {
 ## References
 
 - [RFC EDITOR. RFC 5116: An Interface and Algorithms for Authenticated Encryption](https://www.rfc-editor.org/info/rfc5116/)
-- [NIST. SP 800-38D, Recommendation for Block Cipher Modes of Operation: Galois/Counter Mode (GCM) and GMAC](https://csrc.nist.gov/pubs/sp/800/38/d/final)
-- [NIST. FIPS 197, Advanced Encryption Standard (AES)](https://csrc.nist.gov/pubs/fips/197/final)
 - [RFC EDITOR. RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3](https://www.rfc-editor.org/info/rfc8446/)
 - [RFC EDITOR. RFC 5647: AES Galois Counter Mode for the Secure Shell Transport Layer Protocol](https://www.rfc-editor.org/info/rfc5647/)
 - [Google Cloud. Client-side encryption keys](https://docs.cloud.google.com/storage/docs/encryption/client-side-keys)
