@@ -1,5 +1,5 @@
 ---
-tags: [ae, aead, aes, encryption, gcm, security, symmetric-key]
+tags: [ae, aead, aes, encryption, gcm, security, skc]
 ---
 
 # AES-GCM
@@ -9,11 +9,10 @@ tags: [ae, aead, aes, encryption, gcm, security, symmetric-key]
 AES-GCMはブロック暗号としてAESを・暗号利用モードとしてGCMを採用した暗号化アルゴリズム。
 正式にはRFC 5116でAEAD\_AES\_128\_GCMおよびAEAD\_AES\_256\_GCMとして定義されている。
 
-想定された者にのみ内容が分かり(秘匿性, Confidentiality)、想定された者によって作られたことが分かり(認証性, Authenticity)、欠損や改竄がないことが分かる(完全性, Data Integrity)、関連データ付き認証暗号(Authenticated Encryption with Associated Data, AEAD)の一種。
-暗号側・復号側が同じ鍵を用いる対称鍵暗号の一種。
 一般に普及した技術であり、ハードウェアレベルの助けもあって、大きなデータに対しても多くの環境で高速に動作する。
 
-詳しい理論は主にGCMを参照。
+[AEAD](./AE_AEAD.md)の一種。
+対称鍵暗号の一種。
 
 
 
